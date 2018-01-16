@@ -4,7 +4,7 @@ App definitions are described in INI format. File paths and URLs to .ini files a
 
 Feel free to override PINT_DB with your own app sources.
 
-Alterntively, create a directory named 'packages' and add packages in separate files (one app per file, [example](https://github.com/vensko/pint-packages/tree/master/packages/pint)).
+Alternatively, create a directory named 'packages' and add packages in separate files (one app per file, [example](https://github.com/vensko/pint-packages/tree/master/packages/pint)).
 
 ## Third-party databases
 Default database includes a few automatically generated or imported databases:
