@@ -1,11 +1,21 @@
 App definitions are described in INI format. File paths and URLs to .ini files are passed to Pint via the PINT_DB environment variable as a comma-separated list. Databases, registered by default:
-- [https://d.vensko.net/pint/db/packages.ini](https://d.vensko.net/pint/db/packages.ini) - maintained by Pint's author in [this repository](https://github.com/vensko/pint-packages).  
-Also includes automatically generated or imported databases: [PortableApps.com](https://portableapps.com/apps), [SyMenu](https://www.ugmfree.it/), [NirSoft](https://www.nirsoft.net/), [Sysinternals](https://docs.microsoft.com/en-us/sysinternals/).
+- [https://d.vensko.net/pint/db/packages.ini](https://d.vensko.net/pint/db/packages.ini) - maintained by Pint's author in [this repository](https://github.com/vensko/pint-packages). Also includes [third-party databases](#third-party-databases).
 - packages.user.ini - missing by default, can be used for custom app definitions.  
 
 Feel free to override PINT_DB with your own app sources.
 
 Alterntively, create a directory named 'packages' and add packages in separate files (one app per file, [example](https://github.com/vensko/pint-packages/tree/master/packages/pint)).
+
+## Third-party databases
+Default database includes a few automatically generated or imported databases:
+- [PortableApps.com](https://portableapps.com/apps)
+- [SyMenu](https://www.ugmfree.it/)
+- [NirSoft](https://www.nirsoft.net/)
+- [Sysinternals](https://docs.microsoft.com/en-us/sysinternals/)
+
+Source code for their generation can be found [here](https://github.com/vensko/pint-packages/tree/master/scripts).
+
+Be aware, that some sources may contain version-specific or broken links and may be slightly outdated until manual update. [Primary database](https://github.com/vensko/pint-packages/tree/master/packages/pint) is focused on automatic link extraction from web pages and overrides third-party IDs.
 
 ## INI format
 Each app is described in a separate section:
