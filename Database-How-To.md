@@ -15,7 +15,7 @@ Default database includes a few automatically generated or imported databases:
 
 Source code for their generation can be found [here](https://github.com/vensko/pint-packages/tree/master/scripts).
 
-Be aware, that some sources may contain version-specific or broken links and may be slightly outdated until manual update. [Primary database](https://github.com/vensko/pint-packages/tree/master/packages/pint) is focused on automatic link extraction from web pages and overrides third-party IDs.
+Be aware, that some sources may contain version-specific, duplicate or broken packages and may be slightly outdated until manual update. [Primary database](https://github.com/vensko/pint-packages/tree/master/packages/pint) is focused on automatic link extraction from web pages and overrides third-party IDs.
 
 ## INI format
 Each app is described in a separate section:
