@@ -69,6 +69,9 @@ Possible values:
 
 Usually, type enforcement is not needed, use it only when autodetection fails.
 
+### `args`
+If installer is too tricky for simple unpacking, but supports installation arguments, place them here. Use `$dir` as a placeholder for destination path.
+
 ### `base`
 A base path inside an archive. To better explain this, I better tell, how this works. Once the archive is unpacked into a temporary directory, the script switches to that directory and retrieves a list of files. Then it goes line by line, until the `base` substring is found (it doesn't have to be a valid file or directory path, can be just a fragment). Once this substring is encountered, the working path changes to the directory, containing the file, where the search stopped. *Parent* directory of that file/dir will become the base path.  
 Default `base` value is `.exe`, which means, that the first encountered directory with an .exe file will be used.
