@@ -12,6 +12,7 @@ Default database includes a few automatically generated or imported databases:
 - [SyMenu](https://www.ugmfree.it/)
 - [NirSoft](https://www.nirsoft.net/)
 - [Sysinternals](https://docs.microsoft.com/en-us/sysinternals/)
+- [Sordum](https://www.sordum.org/)
 
 Source code for their generation can be found [here](https://github.com/vensko/pint-packages/tree/master/scripts).
 
