@@ -96,10 +96,13 @@ Pint automatically detects console applications and creates shim files for them.
 Sometimes console app detector misses them. Add file names/masks to `shim` to force shim creation for them.
 
 ### `create`
-To enable portable mode, some applications require particular files to be created. These files can be listed in `create`.
+To enable portable mode, some applications require particular files to be created. These files can be listed in `create`. To create a directory, item name should name with backslash \.
 
 ### `method`
 Set HTTP method for link request (GET by default).  
 
 ### `data`
-If `method` is changed to POST, use this key to set custom payload in the x-www-form-urlencoded format.  
+If `method` is changed to POST, use this key to set custom payload in the x-www-form-urlencoded format.
+
+### `note`
+Show a post-installation note to user (for instance, with instruction how to enable portable mode).
