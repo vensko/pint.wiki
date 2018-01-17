@@ -102,4 +102,4 @@ To enable portable mode, some applications require particular files to be create
 Set HTTP method for link request (GET by default).  
 
 ### `data`
-If **method** is changed to POST, use this key to set custom payload in the x-www-form-urlencoded format.  
+If `method` is changed to POST, use this key to set custom payload in the x-www-form-urlencoded format.  
